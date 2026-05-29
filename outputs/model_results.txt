@@ -1,0 +1,48 @@
+Pipeline de Machine Learning para Classificar o Estagio Evolutivo de Pokemon
+==========================================================================
+Total de exemplos: 386
+Distribuicao das classes:
+- final: 134 (34.7%)
+- inicial: 143 (37.0%)
+- intermediario: 57 (14.8%)
+- sem_evolucao: 52 (13.5%)
+
+Validacao cruzada usada no GridSearchCV: 5 folds
+
+Modelo: LogisticRegression
+--------------------------
+Melhor f1_macro no GridSearchCV: 0.7073
+Acuracia no teste: 0.6923
+Melhores hiperparametros: {'model__C': 10.0, 'model__solver': 'lbfgs'}
+
+               precision    recall  f1-score   support
+
+        final       0.71      0.74      0.73        27
+      inicial       1.00      0.83      0.91        29
+intermediario       0.46      0.50      0.48        12
+ sem_evolucao       0.31      0.40      0.35        10
+
+     accuracy                           0.69        78
+    macro avg       0.62      0.62      0.62        78
+ weighted avg       0.73      0.69      0.71        78
+
+
+Modelo: RandomForestClassifier
+------------------------------
+Melhor f1_macro no GridSearchCV: 0.7279
+Acuracia no teste: 0.7821
+Melhores hiperparametros: {'model__max_depth': None, 'model__min_samples_leaf': 2, 'model__n_estimators': 100}
+
+               precision    recall  f1-score   support
+
+        final       0.68      0.93      0.78        27
+      inicial       0.93      0.97      0.95        29
+intermediario       0.67      0.33      0.44        12
+ sem_evolucao       0.80      0.40      0.53        10
+
+     accuracy                           0.78        78
+    macro avg       0.77      0.66      0.68        78
+ weighted avg       0.79      0.78      0.76        78
+
+
+Melhor modelo geral pelo GridSearchCV: RandomForestClassifier (0.7279)

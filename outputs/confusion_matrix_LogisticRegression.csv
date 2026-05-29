@@ -1,0 +1,5 @@
+real/predito,final,inicial,intermediario,sem_evolucao
+final,20,0,3,4
+inicial,0,24,3,2
+intermediario,3,0,6,3
+sem_evolucao,5,0,1,4
